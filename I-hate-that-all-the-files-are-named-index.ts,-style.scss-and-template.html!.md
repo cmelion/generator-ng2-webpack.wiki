@@ -11,6 +11,7 @@ Aside from the fact that you might already have that problem when looking for su
 So if I wanted to edit the style sheet for my 'about' component, I would issue a Cmd+O and key-in 'about/st'+Enter and the editor would open with my file, similarly I would type 'about/i' for the actual component and 'about/t' for the html template.  It's way faster than scanning tabs or wading through a long list of search results for 'component'.
 
 ![Cmd+Shif+O - Webstorm](https://raw.githubusercontent.com/cmelion/images/master/generator-ng2-webpack/webstorm.png)
+![cmd+O - chrome](https://raw.githubusercontent.com/cmelion/images/master/generator-ng2-webpack/chrome.png)
 
 Additionally, while generators take some of the pain out boiler-plating, many of us still use copy/paste to create new components, then do global search and replace. Having all your imports the same is just one less thing to worry about.
 
