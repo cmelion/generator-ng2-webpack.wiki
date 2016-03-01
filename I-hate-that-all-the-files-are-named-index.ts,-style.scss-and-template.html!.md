@@ -1,5 +1,7 @@
 I get it, you have a dozen tabs open in your IDE or chrome debugger and they all say index.ts.
-Sure you could mouseover the tab and use the parent directory to find the one your looking for, but that is super-annoying.  Aside from the fact that you might already have that problem when looking for super-long-component-name.component.ts and super-long-component-name.component.scss or similarly named services from different areas of the application, it's really not a huge problem with modern IDEs.
+Sure you could mouseover the tab and use the parent directory to find the one your looking for, but that is super-annoying.  
+
+Aside from the fact that you might already have that problem when looking for super-long-component-name.component.ts and super-long-component-name.component.scss or similarly named services from different areas of the application, it's really not a huge problem with modern IDEs.
 
 * Webstorm, IntelliJ and Sublime are smart enough to add extra path information when files with the same name are loaded.
 * The above tools and Chrome developer all allow you to quickly search for a file with Cmd+Shift+O, Cmd+P or Cmd+O.
