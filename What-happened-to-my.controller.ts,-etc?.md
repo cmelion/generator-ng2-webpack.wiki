@@ -66,3 +66,7 @@ omitting the '.component' part of:
 serves to reduce clutter and improve readability.
 
 Any ambiguity over what type of object (component, service, pipe) is removed by referencing the files grandparent rather than repeating '.component.' over and over.
+
+This scheme has the added advantage of everything being self-contained.  If the component is used by two or more components, simply move it up to the closest common parent, or better yet move it into its own repository if it is something that is useful in more than one project.
+
+Why not follow the pattern used by React with JSX and forgo the parent directory altogether?  Opinions differ on the utility of that approach, however, splitting script, html and css into separate files is one of the more obvious ways to reduce the overall sloc count in a file as well as simplifying the organization and aiding editor IntelliSense.
