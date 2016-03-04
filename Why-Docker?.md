@@ -1,2 +1,8 @@
-> We are building a world where anyone anywhere can contribute to a project without installing software. Essential to this is an on-demand IDE where both the tooling and its workspace runtime can be dynamically provisioned ... Existing IDEs are not up to this task: complex per-computer installations, non-portable localhost workspaces that lead to 'but it works on my machine' issues, and limited shared collaboration services -- 
+[![Docker](https://www.docker.com/sites/all/themes/docker/assets/images/logo.png)](https://www.docker.com/)
+
+
+> _**We are building a world where anyone anywhere can contribute to a project without installing software. Essential to this is an on-demand IDE where both the tooling and its workspace runtime can be dynamically provisioned ... Existing IDEs are not up to this task: complex per-computer installations, non-portable localhost workspaces that lead to 'but it works on my machine' issues, and limited shared collaboration services**_ -- 
 > <footer>**Tyler Jewell** <cite>[Eclipse Che launches the cloud IDE revolution](http://www.infoworld.com/article/3026469/application-development/eclipse-che-launches-cloud-ide-revolution.html)</cite></footer>
+
+That is the Holy Grail: A new developer arrives you give her login credentials and a URL and she is immediately productive.
+In the consulting world, it is not unusual to find yourself in an environment where the tech-stack and approval processes are so byzantine that can take two-weeks to become truly productive.  Even well organized projects often take an entire day to provision a machine and get a developer up and running, with the best taking 3-4 hours.  Imagine if you could get a developer up and running on a new project in minutes!  That is one of the promises the cloud IDE revolution makes possible and [Docker](https://www.docker.com/) is the engine that makes it possible.
