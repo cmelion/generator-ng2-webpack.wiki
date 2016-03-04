@@ -10,3 +10,7 @@ In the consulting world, it is not unusual to find yourself in an environment wh
 [![Docker Friends](https://docs.docker.com/images/docker-friends.png)](https://docs.docker.com/)
 
 Docker is actually a suite of tools that lets you design the entire cycle of application development, testing and distribution, as well as manage it with a consistent user interface.
+
+So in a nutshell, Docker simplifies the packaging, distribution, installation and execution of (complex) applications.  What may not be obvious is that a typical developer tech-stack qualifies as a _complex_ application.  One of the goals of this repo is to provide a docker image with everything necessary to start, build and maintain enterprise scale web applications.
+
+Stay tuned!
