@@ -14,3 +14,9 @@ Enterprise development is an order of magnitude [more complex](https://eev.ee/bl
 * A deployment strategy
 ![Deployment diagram](http://merc.tv/img/fig/aws_arch_v1.jpg)
 
+Adding yet more churn is the [migration from ES5 to ES6 and Typescript](https://blogs.msdn.microsoft.com/eternalcoding/2014/04/28/why-we-decided-to-move-from-plain-javascript-to-typescript-for-babylon-js/).
+
+Yeoman generators can be a big part of the solution for all the above _complexities_.  Our AngularJS 1.x, React and AngularJS 2.0 applications all share the same basic structure: They all have routers, components, models and some mechanism for dealing with asynchronous operations (Promise based services, RxJS, BaconJS, SuperAgent or any one of the many Flux Architectures).  They all have linters, unit-tests and E2E-tests and they all have to package the app into an optimized, deployable bundle and even deploy to a CI environment in some cases.
+
+Generators are the place that you capture and update _your_ organizations best practices. All your projects that use the generator can benefit from the lessons learned in each.  By propagating the best practices back to the Yeoman generator, all projects can benefit by simply running `yo <generator-name>` and re-scaffolding the app.  Yeoman will prompt you before overwriting each file (unless you tell it not to) and any changed files can be compared via diff tool (or local history in webstorm) and any necessary merge/restore operations can be performed.  
+
