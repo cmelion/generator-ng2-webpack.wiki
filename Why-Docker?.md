@@ -5,6 +5,7 @@
 > <footer>**Tyler Jewell** <cite>[Eclipse Che launches the cloud IDE revolution](http://www.infoworld.com/article/3026469/application-development/eclipse-che-launches-cloud-ide-revolution.html)</cite></footer>
 
 That is the Holy Grail: A new developer arrives, you give her login credentials and a URL, and she is immediately productive.
+
 In the consulting world, it is not unusual to find yourself in an environment where the tech-stack and approval processes are so byzantine that it can take two-weeks to become truly productive.  Even well organized projects often take an entire day to provision a machine and get a developer up and running, with the best taking 3-4 hours.  Even switching between projects within the same group can become a nightmare when, for example, different projects require different versions of Node or different dependency versions are in a developers workspace.  Imagine if you could get a developer up and running on a new project in minutes, or we could ensure everyone's workspace was identical!  That is one of the promises the cloud IDE revolution promises and [Docker](https://www.docker.com/) is the engine that makes it possible.
 
 [![Docker Friends](https://docs.docker.com/images/docker-friends.png)](https://docs.docker.com/)
