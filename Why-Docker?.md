@@ -6,3 +6,7 @@
 
 That is the Holy Grail: A new developer arrives, you give her login credentials and a URL, and she is immediately productive.
 In the consulting world, it is not unusual to find yourself in an environment where the tech-stack and approval processes are so byzantine that it can take two-weeks to become truly productive.  Even well organized projects often take an entire day to provision a machine and get a developer up and running, with the best taking 3-4 hours.  Imagine if you could get a developer up and running on a new project in minutes!  That is one of the promises the cloud IDE revolution promises and [Docker](https://www.docker.com/) is the engine that makes it possible.
+
+[![Docker Friends](https://docs.docker.com/images/docker-friends.png)](https://docs.docker.com/)
+
+Docker is actually a suite of tools that lets you design the entire cycle of application development, testing and distribution, as well as manage it with a consistent user interface.
