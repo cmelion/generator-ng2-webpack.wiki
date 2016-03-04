@@ -6,4 +6,11 @@ Modern web development is a [complex undertaking](http://www.breck-mckye.com/blo
 > <footer>**othermike, Reddit** <cite>[Another Response to the Selfsame Post](http://www.reddit.com/r/programming/comments/2kl88s/angular_20_drastically_different/clml1hj)</cite></footer>
 
 
-Enterprise development is an order of magnitude more complex.
+Enterprise development is an order of magnitude [more complex](https://eev.ee/blog/2015/09/17/the-sad-state-of-web-app-deployment/).
+
+* You need a testing and CI strategy
+![Jenkins workflow](https://builtbyadam.files.wordpress.com/2010/06/ci-diagram.png)
+
+* A deployment strategy
+![Deployment diagram](http://merc.tv/img/fig/aws_arch_v1.jpg)
+
