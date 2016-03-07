@@ -25,4 +25,6 @@ We've just scratched the surface but hopefully the utility of generators as a to
 
 [![Docker](https://www.docker.com/sites/all/themes/docker/assets/images/logo.png)](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F)
 
-also see:  [Why Docker?](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F)
+also see:  
+* [Why Docker?](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F)
+* https://www.linkedin.com/pulse/case-scaffolding-charles-fulnecky
