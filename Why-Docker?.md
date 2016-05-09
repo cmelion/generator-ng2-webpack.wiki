@@ -14,7 +14,7 @@ Docker is actually a suite of tools that lets you design the entire cycle of app
 
 So in a nutshell, Docker simplifies the packaging, distribution, installation and execution of (complex) applications.  What may not be obvious is that a typical developer tech-stack qualifies as a _complex_ application.  One of the goals of this repo is to provide a docker image with everything necessary to start, build and maintain enterprise scale web applications.
 
-Stay tuned!
+See [Sample Docker Workflow](https://github.com/cmelion/generator-ng2-webpack/wiki/Sample-Docker-Workflow)
 
 see also:
 * https://www.linkedin.com/pulse/why-docker-now-charles-fulnecky
