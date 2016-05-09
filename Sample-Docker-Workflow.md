@@ -2,6 +2,7 @@ The following was performed using [Docker for Mac Beta](https://beta.docker.com/
 
 Steps:
 * Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow)
+* Verify you have the docker-workflow branch
 * Open the local repo in the IDE
 * Open a terminal
 * `npm install -g docker-run` which adds support for [running docker from npm](https://github.com/mafintosh/docker-run)
