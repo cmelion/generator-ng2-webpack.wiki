@@ -10,6 +10,9 @@ Steps:
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
+known limitations:
+* Currently only package.json and the src directory are mapped via volumes.  A better approach would be to introspect all top level files and directories and add a -v entry for each.
+
 Screen shots:
 
 ![npm run docker-start](https://raw.githubusercontent.com/cmelion/images/master/npm_run_docker-start.png)
