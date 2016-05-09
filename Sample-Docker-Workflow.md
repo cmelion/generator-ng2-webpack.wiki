@@ -9,3 +9,6 @@ Steps:
 * Once processing completes, open a browser window at http://localhost:8080
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
+
+Screen shots:
+
