@@ -1,4 +1,4 @@
-The following were performed using Webstorm on a Mac as the development environment but should work in any environment that supports node/npm.
+The following were performed using [Docker for Mac Beta](https://beta.docker.com/docs/) with Webstorm on a Mac as the development environment but should work in any environment that supports docker natively along with node/npm.
 
 Steps:
 * Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow)
