@@ -13,3 +13,5 @@ Steps:
 Screen shots:
 
 ![npm run docker-start](https://raw.githubusercontent.com/cmelion/images/master/npm_run_docker-start.png)
+
+![View in Kitematic after docker-start is run](https://raw.githubusercontent.com/cmelion/images/master/npm_run_docker-start-kitematic.png)
