@@ -13,9 +13,12 @@ Steps:
 
 known limitations:
 * Currently only package.json and the src directory are mapped via volumes.  A better approach would be to introspect all top level files and directories and add a -v entry for each.
+* IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
 
 Screen shots:
 
 ![npm run docker-start](https://raw.githubusercontent.com/cmelion/images/master/npm_run_docker-start.png)
 
 ![View in Kitematic after docker-start is run](https://raw.githubusercontent.com/cmelion/images/master/npm_run_docker-start-kitematic.png)
+
+![Disable Validate Imports](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
