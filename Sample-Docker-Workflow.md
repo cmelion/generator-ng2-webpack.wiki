@@ -17,6 +17,7 @@ Known limitations:
 
 Notes:
 * package.json defaults to using 8080:8080 for port mapping, if you choose to use mis-matched ports (i.e. 8080:32700), hot-loading will fail.  If you need to use another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
+* Kitematic WEB PREVIEW will only test the first port exposed, so if you want to see the preview use port 2368.
 
 Screen shots:
 
