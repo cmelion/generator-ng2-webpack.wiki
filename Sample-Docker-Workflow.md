@@ -16,7 +16,7 @@ Known limitations:
 * IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
 
 Notes:
-package.json defaults to using 8080:8080 for port mapping, if you choose to use mis-matched ports (i.e. 8080:32700), hot-loading will fail.  If you need another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
+* package.json defaults to using 8080:8080 for port mapping, if you choose to use mis-matched ports (i.e. 8080:32700), hot-loading will fail.  If you need another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
 
 Screen shots:
 
