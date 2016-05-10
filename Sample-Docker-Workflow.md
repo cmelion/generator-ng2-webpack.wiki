@@ -11,9 +11,12 @@ Steps:
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
-known limitations:
+Known limitations:
 * Currently only package.json and the src directory are mapped via volumes.  A better approach would be to introspect all top level files and directories and add a -v entry for each.
 * IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
+
+Notes:
+package.json defaults to using 8080:8080 for port mapping, if you choose to use mis-matched ports (i.e. 8080:32700), hot-loading will fail.  If you need another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
 
 Screen shots:
 
