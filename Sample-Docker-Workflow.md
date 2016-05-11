@@ -7,7 +7,7 @@ Steps:
 * Open a terminal
 * `npm install -g docker-run` which adds support for [running docker from npm](https://github.com/mafintosh/docker-run)
 * `npm run docker-start` from a terminal or use the npm tool window
-* Once processing completes, open a browser window at http://localhost:8080
+* Once processing completes, open a browser window at http://localhost:2368
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
@@ -16,7 +16,7 @@ Known limitations:
 * IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
 
 Notes:
-* package.json defaults to using 8080:8080 for port mapping, if you choose to use mis-matched ports (i.e. 8080:32700), hot-loading will fail.  If you need to use another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
+* package.json defaults to using 2368:2368 for port mapping, if you choose to use mis-matched ports (i.e. 2368:32700), hot-loading will fail.  If you need to use another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
 * Kitematic WEB PREVIEW will only test the first port exposed, so if you want to see the preview use port 2368.
 
 Screen shots:
