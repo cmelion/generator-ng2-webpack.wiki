@@ -22,6 +22,7 @@ Notes:
 `sudo nano /private/etc/hosts`
 adding:
 `0.0.0.0 docker.local`
+* [generator-ng2-webpack on DockerHub](https://hub.docker.com/r/cmelion/generator-ng2-webpack/)
 
 Screen shots:
 
