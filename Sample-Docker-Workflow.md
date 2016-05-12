@@ -1,7 +1,7 @@
 The following was performed using [Docker for Mac Beta](https://beta.docker.com/docs/) with Webstorm on a Mac as the development environment but should work in any environment that supports docker natively along with node/npm and the `pwd` command.  For more background see [Why Docker](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F).
 
 Steps:
-* Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow)
+* Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow) to a location under your user folder (~/).
 * Verify you have the docker-workflow branch
 * Open the local repo in the IDE
 * Open a terminal
@@ -12,6 +12,7 @@ Steps:
 * Observe that your changes are reflected in the browser without having to refresh
 
 Known limitations:
+* docker-start (docker run) will fail if run outside the current users home directory.
 * Currently only package.json and the src directory are mapped via volumes.  A better approach would be to introspect all top level files and directories and add a -v entry for each.
 * IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
 
