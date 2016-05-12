@@ -1,6 +1,7 @@
 The following was performed using [Docker for Mac Beta](https://beta.docker.com/docs/) with Webstorm on a Mac as the development environment but should work in any environment that supports docker natively along with node/npm and the `pwd` command.  For more background see [Why Docker](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F).
 
 Steps:
+* check your Docker Beta version by entering `docker -v `at the terminal prompt. Docker version 1.11.1, build 5604cbe is the latest as of May 12, 2016.
 * Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow) to a location under your user folder (~/).
 * Verify you have the docker-workflow branch
 * Open the local repo in the IDE
