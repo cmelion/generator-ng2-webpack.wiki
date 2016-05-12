@@ -2,7 +2,7 @@ The following was performed using [Docker for Mac Beta](https://beta.docker.com/
 
 Steps:
 * Check your Docker Beta version by entering `docker -v `at the terminal prompt. Docker version 1.11.1, build 5604cbe is the latest as of May 12, 2016.
-* Enter docker ps and verify the docker daemon is running.
+* Enter `docker ps` and verify the docker daemon is running.
 * Clone the github repo [Docker Workflow](https://github.com/cmelion/ng2-webpack-demo-app/tree/docker-workflow) to a location under your user folder (~/).
 * Verify you have the docker-workflow branch
 * Open the local repo in the IDE
