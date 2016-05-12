@@ -1,4 +1,4 @@
-The following was performed using [Docker for Mac Beta](https://beta.docker.com/docs/) with Webstorm on a Mac as the development environment but should work in any environment that supports docker natively ( [dlite may also work in place of Docker Beta](https://github.com/nlf/dlite) ) along with node/npm and the `pwd` command.  For more background see [Why Docker](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F).
+The following was performed using [Docker for Mac Beta](https://beta.docker.com/docs/) with Webstorm on a Mac as the development environment but should work in any environment that supports docker natively ([dlite may also work in place of Docker Beta](https://github.com/nlf/dlite)) along with node/npm and the `pwd` command.  For more background see [Why Docker](https://github.com/cmelion/generator-ng2-webpack/wiki/Why-Docker%3F).
 
 Steps:
 * Check your Docker Beta version by entering `docker -v `at the terminal prompt. Docker version 1.11.1, build 5604cbe is the latest as of May 12, 2016.
