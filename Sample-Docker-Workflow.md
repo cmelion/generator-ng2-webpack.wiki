@@ -13,6 +13,10 @@ Steps:
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
+Extra Credit:
+* Override the default [karma.config](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/karma.conf.js) by adding a copy in your projects root folder.
+* Add a volume mapping in /config/docker-run.js
+
 Known limitations:
 * docker-start (docker run) will fail if run outside the current users home directory.
 * Currently only package.json and the src directory are mapped via volumes.  A better approach would be to introspect all top level files and directories and add a -v entry for each.
