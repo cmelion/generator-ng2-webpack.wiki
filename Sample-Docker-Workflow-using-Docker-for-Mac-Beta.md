@@ -13,7 +13,7 @@ Steps:
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
-Extra Credit:
+Extra Credit (docker-run task currently breaks hot-loading and file sync in webpack dev server):
 * Override the default [karma.config](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/karma.conf.js) by adding a copy in your projects root folder.
 * Add a volume mapping in /config/docker-run.js
 
