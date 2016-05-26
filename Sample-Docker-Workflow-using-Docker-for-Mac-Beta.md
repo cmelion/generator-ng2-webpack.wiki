@@ -14,7 +14,12 @@ Steps:
 * Observe that your changes are reflected in the browser without having to refresh
 
 Extra Credit:
-* Override the default [README.md](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/README.md) by adding a volume mapping in [docker-compose.yml](https://github.com/cmelion/ng2-webpack-demo-app/blob/docker-workflow/docker-compose.yml).
+* Open a terminal window into the docker image and `cat README.md`
+* note that it differs from the README.md in the repo
+* Override the default [README.md](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/README.md) by adding a volume mapping in [docker-compose.yml](https://github.com/cmelion/ng2-webpack-demo-app/blob/docker-workflow/docker-compose.yml)
+* `npm run docker-stop`
+* `npm run docker-start`
+* note that the files are now in sync
 
 Known limitations:
 * docker-start (docker run) will fail if run outside the current users home directory.
