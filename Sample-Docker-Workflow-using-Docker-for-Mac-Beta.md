@@ -7,17 +7,14 @@ Steps:
 * Verify you have the docker-workflow branch
 * Open the local repo in the IDE
 * Open a terminal
-* `npm install -g docker-run` which adds support for [running docker from npm](https://github.com/mafintosh/docker-run)
+* `npm install -g docker-run` which adds support for [running docker from npm](https://github.com/mafintosh/docker-run) (optional step if docker-start fails with error)
 * `npm run docker-start` from a terminal or use the npm tool window
 * Once processing completes, open a browser window at [http://localhost:2368](http://localhost:2368)
 * Make some changes in ng2-webpack-demo-app/src/app/components/home/template.html
 * Observe that your changes are reflected in the browser without having to refresh
 
-Extra Credit (WARNING!!! docker-run task currently breaks hot-loading and file sync in webpack dev server):
-* Override the default [karma.config](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/karma.conf.js) by adding a copy in your projects root folder.
-* Add a volume mapping in /config/docker-run.js
-
-![Add a volume mapping](https://raw.githubusercontent.com/cmelion/images/master/npm-run-docker-add-configs.png)
+Extra Credit:
+* Override the default [README.md](https://raw.githubusercontent.com/cmelion/generator-ng2-webpack/master/generators/app/templates/README.md) by adding a volume mapping in [docker-compose.yml](https://github.com/cmelion/ng2-webpack-demo-app/blob/docker-workflow/docker-compose.yml).
 
 Known limitations:
 * docker-start (docker run) will fail if run outside the current users home directory.
