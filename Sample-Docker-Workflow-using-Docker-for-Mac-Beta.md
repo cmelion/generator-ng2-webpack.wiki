@@ -25,6 +25,7 @@ Known limitations:
 * Debugging unit tests can be challenging, see [issue 11](https://github.com/cmelion/generator-ng2-webpack/issues/11)
 
 Notes:
+* If you encounter an "Unresolved function or method" error in Webstorm see http://stackoverflow.com/a/35893441 for resolution.
 * package.json defaults to using 2368:2368 for port mapping, if you choose to use mis-matched ports (i.e. 2368:32700), hot-loading will fail.  If you need to use another port you can choose from 8000, 8080, 3000, 5000, 2368, 9200, and 8983.
 * Kitematic WEB PREVIEW will only test the first port exposed, so if you want to see the preview use port 2368.
 * The latest Docker Beta exposes http://localhost, Kitematic still expects http://docker.local, in order to link directly from Kitematic you will need to add docker.local to your hosts file:
