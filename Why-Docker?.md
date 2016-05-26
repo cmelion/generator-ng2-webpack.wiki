@@ -1,6 +1,6 @@
 [![Docker](https://www.docker.com/sites/all/themes/docker/assets/images/logo.png)](https://www.docker.com/)
 
-tl;dr [Sample Docker Workflow](https://github.com/cmelion/generator-ng2-webpack/wiki/Sample-Docker-Workflow)
+tl;dr [Sample Docker Workflow](https://github.com/cmelion/generator-ng2-webpack/wiki/Sample-Docker-Workflow-using-Docker-for-Mac-Beta)
 > _**We are building a world where anyone anywhere can contribute to a project without installing software. Essential to this is an on-demand IDE where both the tooling and its workspace runtime can be dynamically provisioned ... Existing IDEs are not up to this task: complex per-computer installations, non-portable localhost workspaces that lead to 'but it works on my machine' issues, and limited shared collaboration services**_ -- 
 > <footer>**Tyler Jewell** <cite>[Eclipse Che launches the cloud IDE revolution](http://www.infoworld.com/article/3026469/application-development/eclipse-che-launches-cloud-ide-revolution.html)</cite></footer>
 
