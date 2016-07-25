@@ -1,6 +1,6 @@
 The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) includes a simple [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) application that uses [MDL](https://getmdl.io/)
 
-Steps:
+## Steps:
 * import 'material-design-lite/material.js';  // src/vendor.ts
 * in src/style/app.scss, import the desired components:
 ```
@@ -20,12 +20,13 @@ Steps:
 // etc.
 ```
  
+## Issues
 
-Issue - MDL augmented DOM effects are not applied:
+### Issue - MDL augmented DOM effects are not applied:
 * consistently during state changes
 * during route changes
 
-Solution:
+### Solution:
 ```
     ngAfterViewInit() {
         // Ensure material-design-lite effects are applied
