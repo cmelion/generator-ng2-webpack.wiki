@@ -25,6 +25,16 @@ The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) 
         includePaths: [path.resolve(__dirname, "./node_modules/material-design-lite/src")]
     };
 ```
+* Add Material Design classes to your templates
+```
+    <div class="mdl-card__actions">
+        <button type="submit" (click)="cancelled.emit(selectedItem)"
+                class="mdl-button mdl-js-button mdl-js-ripple-effect">Cancel</button>
+        <button type="submit" (click)="saved.emit(selectedItem)"
+                class="mdl-button mdl-js-button mdl-button--colored mdl-js-ripple-effect">Save</button>
+    </div>
+```
+
  
 ## Issues
 
