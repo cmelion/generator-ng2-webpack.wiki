@@ -2,7 +2,14 @@ The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) 
 
 ## Steps:
 * ```import 'material-design-lite/material.js';  // src/vendor.ts ```
-* or 
+* or just the desired components
+```
+import 'material-design-lite/src/mdlComponentHandler.js';
+import 'material-design-lite/src/button/button';
+import 'material-design-lite/src/layout/layout';
+import 'material-design-lite/src/ripple/ripple';
+import 'material-design-lite/src/textfield/textfield';
+```
 * in src/style/app.scss, import the desired components:
 ```
 /* Material Design Lite */
