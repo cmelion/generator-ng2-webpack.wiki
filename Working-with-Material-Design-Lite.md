@@ -1,3 +1,3 @@
 The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) includes a simple [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) that uses [MDL](https://getmdl.io/)
 
-![MDL styling](images/generator-ng2-webpack/redux-observable-demo.png)
+![MDL styling](https://github.com/cmelion/images/generator-ng2-webpack/redux-observable-demo.png)
