@@ -2,8 +2,8 @@ The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) 
 
 Issue:
 * MDL augmented DOM effects are not applied consistently
+
 Solution:
-* 
 ```
     ngAfterViewInit() {
         // Ensure material-design-lite effects are applied
