@@ -2,6 +2,7 @@ The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) 
 
 Issue:
 * MDL augmented DOM effects are not applied consistently during state changes
+* MDL augmented DOM effects are not applied during route changes
 
 Solution:
 ```
