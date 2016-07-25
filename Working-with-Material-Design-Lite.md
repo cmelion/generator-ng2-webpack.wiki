@@ -14,6 +14,8 @@ Steps:
 @import "resets/resets";
 @import "typography/typography";
 
+// etc.
+
 // Components
 @import "palette/palette";
 ```
