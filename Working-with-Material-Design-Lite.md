@@ -19,6 +19,12 @@ The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) 
 
 // etc.
 ```
+* Simplify sass imports by setting include paths in webpack.config.js
+```
+    config.sassLoader = {
+        includePaths: [path.resolve(__dirname, "./node_modules/material-design-lite/src")]
+    };
+```
  
 ## Issues
 
