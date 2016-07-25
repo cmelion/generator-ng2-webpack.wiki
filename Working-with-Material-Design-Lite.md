@@ -11,4 +11,6 @@ Solution:
     }
 ```
 
+
+screenshot of demo:
 ![MDL styling](https://github.com/cmelion/images/raw/master/generator-ng2-webpack/redux-observable-demo.png)
