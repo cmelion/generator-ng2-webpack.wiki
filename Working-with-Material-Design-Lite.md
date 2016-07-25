@@ -1,7 +1,7 @@
 The ng2-webpack [Demo project](https://github.com/cmelion/ng2-webpack-demo-app) includes a simple [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) application that uses [MDL](https://getmdl.io/)
 
 Issue:
-* MDL augmented DOM effects are not applied consistently
+* MDL augmented DOM effects are not applied consistently during state changes
 
 Solution:
 ```
