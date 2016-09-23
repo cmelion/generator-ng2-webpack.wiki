@@ -26,7 +26,7 @@ Known limitations:
 * IDE's like Webstorm will attempt to validate import paths, the imports may be in the container so [disable the inspection in preferences](https://raw.githubusercontent.com/cmelion/images/master/disable-typescript-validate-imports.png)
 * Debugging unit tests can be challenging, see [issue 11](https://github.com/cmelion/generator-ng2-webpack/issues/11)
 * Docker Beta 13 [fails to sync edits](https://forums.docker.com/t/docker-beta-13-for-mac-breaks-file-sync-when-using-webstorm-2016/13722) when using Webstorm 2016 and requires additional configuration.  Edits using Sublime, for example, do get synced.
-* webpack-dev-server needs [polling set](https://github.com/cmelion/generator-ng2-webpack/issues/46) to support hot-loading.
+* webpack-dev-server needs [polling set on Windows](https://github.com/cmelion/generator-ng2-webpack/issues/46) to support hot-loading.
 
 Notes:
 * If you encounter an "Unresolved function or method" error in Webstorm see http://stackoverflow.com/a/35893441 for resolution.
