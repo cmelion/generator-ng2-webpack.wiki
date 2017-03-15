@@ -1,3 +1,5 @@
+Update March 15, 2017:  The latest Webstorm hides key directory path information in the editor tab.  I recommend using [Tabdir](https://plugins.jetbrains.com/plugin/5045-tabdir) and unchecking `Count from start`.
+
 I get it, you have a dozen tabs open in your IDE or chrome debugger and they all say index.ts.
 Sure you could mouseover the tab and use the parent directory to find the one your looking for, but that is super-annoying.  
 
