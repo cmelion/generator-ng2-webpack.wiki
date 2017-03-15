@@ -70,3 +70,5 @@ Any ambiguity over what type of object (component, service, pipe) is removed by 
 This scheme has the added advantage of everything being self-contained.  If the component is used by two or more components, simply move it up to the closest common parent, or better yet move it into its own repository if it is something that is useful in more than one project.
 
 Why not follow the pattern used by React with JSX and forgo the parent directory altogether?  Opinions differ on the utility of that approach, however, splitting script, html and css into separate files is one of the more obvious ways to reduce the overall sloc count in a file as well as simplifying the organization and aiding editor IntelliSense.  Regardless, supporting utilities, tests and documentation would still require a wrapping parent folder.
+
+[see also](https://github.com/cmelion/generator-ng2-webpack/wiki/I-hate-that-all-the-files-are-named-index.ts,-style.scss-and-template.html!)
