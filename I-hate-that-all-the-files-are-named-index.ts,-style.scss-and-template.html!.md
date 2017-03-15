@@ -39,3 +39,5 @@ import {Home} from './components/home';     // ./components/home/index.ts
 vs
 { path: '/my-long-pathname', loader: () => require('./components/my-long-component-name/my-long-component-name.async')('About'), name: 'About' }
 ```
+
+[see also](https://github.com/cmelion/generator-ng2-webpack/wiki/What-happened-to-my.controller.ts,-etc%3F)
