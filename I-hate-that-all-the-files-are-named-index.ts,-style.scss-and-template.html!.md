@@ -17,6 +17,8 @@ So if I wanted to edit the style sheet for my 'about' component, I would issue a
 ![Cmd+Shif+O - Webstorm](https://raw.githubusercontent.com/cmelion/images/master/generator-ng2-webpack/webstorm.png)
 ![cmd+O - chrome](https://raw.githubusercontent.com/cmelion/images/master/generator-ng2-webpack/chrome.png)
 
+Now imagine I want to rename a component: I do a global search and replace to change all the references within the file system, but now I have to change the related filenames too!  Luckily my version control is usually smart enough to realize the filenames have changed and can keep track of the version history.
+
 Additionally, while generators take some of the pain out of boiler-plating, many of us still use copy/paste to create new components then do a global search and replace. Having all your imports the same is just one less thing to worry about.
 
 ```
